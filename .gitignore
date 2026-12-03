@@ -1,0 +1,5 @@
+tools/csv/
+**/__pycache__/
+*.pyc
+dist/
+*.zip

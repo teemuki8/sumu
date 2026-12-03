@@ -1,0 +1,18 @@
+## Interface: 16001
+## Title: Sumu
+## Notes: Kartalla tarkat maastokohdat, joissa tutkimattomat osa-alueet paljastuvat, kalaparvien paikat ja Explore Azeroth -lista (Legacy) minimap-napista. Vain näyttää tietoa.
+## Author: Sumu
+## Version: 0.5.0
+## SavedVariables: SumuDB
+## IconTexture: Interface\Icons\INV_Misc_Spyglass_03
+## AddonCompartmentFunc: Sumu_OnCompartmentClick
+## AllowLoadGameType: camelot
+
+Data.lua
+Pools.lua
+Logic.lua
+Map.lua
+Fishing.lua
+MinimapButton.lua
+Panel.lua
+Core.lua
